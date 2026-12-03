@@ -31,9 +31,9 @@ import figmaLogo from "../assets/tech_logo/figma.png";
 import netlifyLogo from "../assets/tech_logo/netlify.png";
 
 //    3 project section logo
-import foodieHamburgerLogo  from "../assets/project_logo/foodie-humburger-menu.png";
-import restCountriesLogo from "../assets/project_logo/rest-country-api.png";
-import shoeCompanyLogo from "../assets/project_logo/shoe-company.png";
+import zovvyFoodsLogo from "../assets/project_logo/project-1.png";
+import indianKartLogo from "../assets/project_logo/project-2.png";
+import iggymetLogo from "../assets/project_logo/project-3.png";
    
 
 
@@ -49,6 +49,10 @@ export const navItems = [
 	{
 		id: "skills",
 		label: "Skills",
+	},
+	{
+		id: "experience",
+		label: "Experience",
 	},
 	{
 		id: "projects",
@@ -136,32 +140,34 @@ export const skillsInfo = [
 export const projects = [
 	{
 		id: 0,
-		title: "Rest Countries Explorer",
+		title: "Zovvy Foods – E-commerce Website",
 		description:
-			"An interactive and visually appealing React.js web app that allows users to explore detailed information about countries from around the world. Using the REST Countries API, users can search, filter by region, and view key details such as population, capital, flags, and bordering countries. Built with responsiveness and modern UI principles, this project offers a smooth and engaging experience for geography enthusiasts and curious minds alike.",
-		image: restCountriesLogo,
-		tags: ["HTML", "CSS", "JavaScript", "React JS", "API"],
-		github: "https://github.com/aditi1717/rest-countries-api-project",
-		webapp: "https://rest-country-aditi-app.netlify.app/", // replace with actual live link if available
+			"Developed an e-commerce website for premium dry fruits and healthy snacks, focusing on responsive design and a smooth shopping experience.",
+		image: zovvyFoodsLogo,
+		tags: ["E-commerce", "Responsive Design", "Shopping Experience"],
+		webapp: "https://www.zovvyfoods.com/",
 	},
 	{
 		id: 1,
-		title: "Foodie Hamburger Menu",
+		title: "IndianKart – E-commerce Platform",
 		description:
-			"A visually appealing and responsive frontend web page built using HTML, CSS & JavaScript. Showcases a dynamic hamburger menu design where users can navigate through sections like Top Picks, Stunner Menu, New Foodie Collection, and Deal of the Day. Includes smooth menu toggle animation and mobile‑first layout.",
-		image: foodieHamburgerLogo,
-		tags: ["HTML", "CSS", "JavaScript", "Responsive Design", "UI/UX"],
-		github: "https://github.com/aditi1717/Foodie-humburger-project",
-		webapp: "https://foodie-humburger-menu.netlify.app/",
+			"Worked on a multi-role e-commerce platform with customer, admin, and delivery management features.",
+		highlights: [
+			"Product and order management.",
+			"Delivery and serviceability functionality.",
+			"Dynamic content management and notifications.",
+		],
+		image: indianKartLogo,
+		tags: ["Multi-Role", "E-commerce", "Order Management", "Delivery"],
+		webapp: "https://www.indiankart.in/",
 	},
 	{
 		id: 2,
-		title: "Shoe Company Showcase",
+		title: "Iggymet – Web Application",
 		description:
-			"A modern and responsive frontend website for a fictional shoe brand, built using HTML, Tailwind CSS, and JavaScript. It features clean product layouts, smooth hover effects, and a mobile-first design approach powered by utility-first Tailwind classes. Perfect for showcasing ecommerce design skills.",
-		image: shoeCompanyLogo,
-		tags: ["HTML", "Tailwind CSS", "JavaScript", "Responsive Design", "UI/UX"],
-		github: "https://github.com/aditi1717/shoe-company-project",
-		webapp: "https://aditi-shoe-company.netlify.app/",
+			"Worked on developing a web application with a focus on responsive user interfaces and user-friendly navigation.",
+		image: iggymetLogo,
+		tags: ["Web Application", "Responsive UI", "User-Friendly Navigation"],
+		webapp: "https://iggymet.com/",
 	},
 ];

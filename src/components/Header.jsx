@@ -33,7 +33,7 @@ export default function Header() {
         } absolute top-1 right-0 flex-col space-y-2 px-10 py-8 sm:static sm:flex sm:flex-1 sm:flex-row sm:space-y-0 sm:p-0`}
       >
         {/* list items  */}
-        <ul className="relative items-center justify-center space-y-2 text-base font-semibold sm:mx-auto sm:flex sm:gap-5 sm:space-y-0 md:gap-10 md:text-[17px] lg:text-lg">
+        <ul className="relative items-center justify-center space-y-2 text-base font-semibold sm:mx-auto sm:flex sm:gap-4 sm:space-y-0 md:gap-7 md:text-[17px] lg:text-lg">
           <li className="cursor-pointer text-[#D1D5DB] hover:text-[#8245ec] sm:hidden">
             <IoClose
               size={24}
