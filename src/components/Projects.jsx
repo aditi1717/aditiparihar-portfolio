@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { FiArrowUpRight } from "react-icons/fi";
 import { projects } from "../constants/Constants";
 
 export default function Projects() {
@@ -35,7 +36,7 @@ export default function Projects() {
           return (
             <div
               key={project.id}
-              className="flex h-full w-full max-w-[350px] cursor-pointer flex-col justify-between space-y-6 rounded-2xl border border-white bg-gray-900 px-3 py-4 text-center shadow-2xl transition-transform duration-300 hover:-translate-y-2 hover:shadow-purple-500/50 md:max-w-[260px] md:px-4 md:py-6"
+              className="flex h-full w-full max-w-[350px] cursor-pointer flex-col justify-between space-y-6 rounded-2xl border border-white bg-gray-900 px-3 py-4 text-left shadow-2xl transition-transform duration-300 hover:-translate-y-2 hover:shadow-purple-500/50 md:max-w-[260px] md:px-4 md:py-6"
               onClick={() => handleOpenModel(project)}
             >
               <div className="overflow-hidden rounded-2xl">
@@ -47,14 +48,29 @@ export default function Projects() {
               </div>
               <div className="flex flex-1 flex-col justify-between space-y-4">
                 <div className="space-y-3">
-                  <h3 className="text-lg font-bold text-white md:text-xl">
-                    {project.title}
-                  </h3>
+                  <div className="flex items-start justify-between gap-2">
+                    <h3 className="text-lg font-bold text-white md:text-xl">
+                      {project.title}
+                    </h3>
+                    {project.webapp && (
+                      <a
+                        href={project.webapp}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        aria-label={`Open ${project.title} live website`}
+                        title="Open live project"
+                        className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-purple-500/40 bg-[#251F38] text-purple-300 transition-all duration-200 hover:scale-110 hover:border-[#8245ec] hover:bg-[#8245ec] hover:text-white"
+                      >
+                        <FiArrowUpRight className="h-4 w-4" />
+                      </a>
+                    )}
+                  </div>
                   <p className="line-clamp-3 text-sm leading-6 text-gray-400">
                     {project.description}
                   </p>
                 </div>
-                <div className="flex flex-wrap justify-center gap-2">
+                <div className="flex flex-wrap gap-2">
                   {project.tags.map((tag, index) => {
                     return (
                       <span
@@ -140,9 +156,10 @@ export default function Projects() {
                       href={selectedProject.webapp}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 max-w-xs rounded-2xl bg-purple-600 px-4 py-2 text-sm font-semibold text-white hover:bg-purple-800 xs:text-base sm:text-xl"
+                      className="inline-flex flex-1 max-w-xs items-center justify-center gap-2 rounded-2xl bg-purple-600 px-4 py-2 text-sm font-semibold text-white hover:bg-purple-800 xs:text-base sm:text-xl"
                     >
                       View Live
+                      <FiArrowUpRight className="h-5 w-5" />
                     </a>
                   )}
                 </div>
