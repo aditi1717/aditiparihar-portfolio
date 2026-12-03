@@ -1,4 +1,4 @@
-import aditipic from "../assets/Aditi.jpeg";
+import aditipic from "../assets/aditi.jpeg";
 
 // for typing effect
 import { ReactTyped } from "react-typed";
@@ -9,15 +9,15 @@ import Tilt from "react-parallax-tilt";
 export default function About() {
   return (
     <section id="about" className="w-full relative mt-25 sm:mt-40 flex max-w-[900px] px-6 mx-auto  flex-col items-center gap-8 md:flex-row md:gap-4">
-       {/* for bulb like effect */}
-			<div
-				className=" absolute top-4 bg-transparent left-22 lg:left-14 rounded-full"
-				style={{
-					boxShadow: " 0px 0px 160px 44px rgb(130, 69, 236)",
-				}}
-			>
-				{" "}
-			</div>
+      {/* for bulb like effect */}
+      <div
+        className=" absolute top-4 bg-transparent left-22 lg:left-14 rounded-full"
+        style={{
+          boxShadow: " 0px 0px 160px 44px rgb(130, 69, 236)",
+        }}
+      >
+        {" "}
+      </div>
       <Tilt
         glareEnable={false}
         tiltMaxAngleX={15}
@@ -47,22 +47,19 @@ export default function About() {
             strings={["Frontend Development", "Backened Development"]}
             typeSpeed={40}
             backSpeed={50}
-           
+
             loop
           >
           </ReactTyped>
         </h2>
         <p className="text-sm xs:text-base leading-7 text-gray-400  md:text-[17px] lg:text-lg w-full">
-          I’m a full-stack web developer with hands-on experience in building
-          projects using the MERN stack. Through personal and academic projects,
-          I’ve developed skills in both front-end and back-end technologies to
-          create smooth and responsive user experiences.
+          I'm a MERN Stack Developer with 1+ year of experience building and maintaining full-stack web applications. I work with React.js, Node.js, Express.js, and MongoDB to develop responsive user interfaces, REST APIs, and scalable backend functionality. I enjoy solving problems and turning ideas into practical web solutions.
         </p>
         <div
           className="mt-4 md:mt-6 xs:text-[14px] inline-block rounded-full bg-[#8245ec] px-4 py-2 text-center text-xs font-semibold md:text-base"
           style={{ boxShadow: " 0px 0px 40px 0px rgb(130, 69, 236)" }}
         >
-          <a className="text-white" href="https://drive.google.com/file/d/1JAhq49nPkkazGivQCNpVzF6nQaCRyUdz/view?usp=sharing" target="_blank"   rel="noopener noreferrer">
+          <a className="text-white" href="https://drive.google.com/file/d/1vkyi0-JmkYv_NV5Xpqnw4Zf1fALfPtw6/view" target="_blank" rel="noopener noreferrer">
             DOWNLOAD CV
           </a>
         </div>
